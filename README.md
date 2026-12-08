@@ -9,6 +9,7 @@ Aeons Light EQ automatically detects the fundamental frequency of your audio and
 ## Features
 
 - **Follows Every Note** — bands lock onto the fundamental and ride the harmonic series in real time
+- **Per-band processing** lets you choose Stereo, Mid, Side, Left or Right for each band.
 - **8 Configurable Bands** - any harmonic, sub-harmonic, musical interval or custom multiplier, as a
   bell, shelf, notch, high pass or low pass, at 6 to 48 dB/oct
 - **Shape tone and control peaks independently** — combine a permanent boost or cut with separate dynamic adjustment.
@@ -53,6 +54,14 @@ Aeons Light EQ automatically detects the fundamental frequency of your audio and
 > Try it free with full functionality. A lifetime license from [aeonslight.com](https://www.aeonslight.com) removes the countdown screen.
 
 ## Changelog
+
+### v2.2.0 (2026-12-08)
+
+- Added per-band Mid/Side processing.
+- Added Undo and Redo buttons to the top bar.
+- Improved multi-band selection and editing.
+- Added left and right arrow shortcuts to step through harmonics.
+- Various bug fixes.
 
 ### v2.1.0 (2026-11-09)
 
